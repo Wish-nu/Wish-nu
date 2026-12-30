@@ -2,18 +2,18 @@
 
 # Hi there 👋
 
-Hi, I’m Preetham Kumar, a passionate Web Developer and Blockchain Developer
+Hi, I'm Preetham Kumar, a full-stack developer and blockchain developer.
 
-- 🔭 I’m currently working on my personal projects
-- 🌱 I’m currently learning TypeScript
-- 💻 I am fluent with the following frontend programs:- HTML, CSS, JavaScript, React.js
-- 🖥️ I am fluent with the following backend programs:- Node.js, Express.js
-- 🤖 I am fluent with the following Blockchain programs:- Solidity, Ethereum, Web3.js, Truffle
-- 🧑‍💻 I am fluent with the following Databases:- MongoDB, MySQL
-- 💬 Ask me about anything
-- 😄 Pronouns: He/Him
+- 🔭 Building web apps, websites and blockchain projects
+- 🌱 Currently learning Linux and Hardhat
+- 💻 Front end: React, TypeScript, JavaScript, HTML, CSS
+- 🖥️ Back end: Node.js, Express, Python, PostgreSQL
+- ⛓️ Blockchain: Solidity, Ethereum, Web3.js
+- 🧰 Tools: Git, Docker, GitHub Actions
+- 🤝 Open to freelance work
+- 🙋 Ask me about anything
 
-[![Gmail](https://img.shields.io/badge/%20-Send%20Mail-black?color=14171A&labelColor=ef5350&logo=gmail&logoColor=ffffff&style=for-the-badge)](vppreethamkumar@gmail.com)
+[![Gmail](https://img.shields.io/badge/%20-Send%20Mail-black?color=14171A&labelColor=ef5350&logo=gmail&logoColor=ffffff&style=for-the-badge)](mailto:vppreethamkumar@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/claude_arte/)
 [![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/user/1236867781207523359)
 
@@ -44,6 +44,26 @@ Hi, I’m Preetham Kumar, a passionate Web Developer and Blockchain Developer
     <img alt="Java" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="50" height="50" />
   </td>
   </tr>
+  <tr>
+  <td>
+    <img alt="TypeScript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="50" height="50" />
+  </td>
+  <td>
+    <img alt="Express" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/ExpressJS-Dark.svg" width="50" height="50" />
+  </td>
+  <td>
+    <img alt="PostgreSQL" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="50" height="50" />
+  </td>
+  <td>
+    <img alt="Solidity" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Solidity.svg" width="50" height="50" />
+  </td>
+  <td>
+    <img alt="Ethereum" src="https://raw.githubusercontent.com/spothq/cryptocurrency-icons/master/svg/color/eth.svg" width="50" height="50" />
+  </td>
+  <td>
+    <img alt="Web3.js" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/web3js/web3js-original.svg" width="50" height="50" />
+  </td>
+  </tr>
 </table>
 
 ## Tools:
@@ -61,10 +81,22 @@ Hi, I’m Preetham Kumar, a passionate Web Developer and Blockchain Developer
       <img alt="Git" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="50" height="50" />
     </td>
     <td>
-      <img alt="GitHub" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="50" height="50" />
+      <img alt="GitHub" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Github-Dark.svg" width="50" height="50" />
     </td>
     <td>
-      <img alt="Vercel" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg" width="50" height="50" />
+      <img alt="Vercel" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Vercel-Dark.svg" width="50" height="50" />
+    </td>
+    <td>
+      <img alt="Docker" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="50" height="50" />
+    </td>
+    <td>
+      <img alt="GitHub Actions" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" width="50" height="50" />
+    </td>
+    <td>
+      <img alt="Hardhat" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/hardhat/hardhat-original.svg" width="50" height="50" />
+    </td>
+    <td>
+      <img alt="Linux" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="50" height="50" />
     </td>
   </tr>
 </table>
