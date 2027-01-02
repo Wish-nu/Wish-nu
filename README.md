@@ -9,6 +9,7 @@ Hi, I'm Preetham Kumar, a full-stack developer and blockchain developer.
 - 💻 Front end: React, TypeScript, JavaScript, HTML, CSS
 - 🖥️ Back end: Node.js, Express, Python, PostgreSQL
 - ⛓️ Blockchain: Solidity, Ethereum, Web3.js
+- ☕ Latest project: [Karak Points](https://github.com/Wish-nu/karak-points), a loyalty token dApp built with Solidity, Hardhat, React and TypeScript
 - 🧰 Tools: Git, Docker, GitHub Actions
 - 🤝 Open to freelance work
 - 🙋 Ask me about anything
